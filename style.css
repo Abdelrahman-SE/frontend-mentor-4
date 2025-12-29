@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --font-default: "Outfit", sans-serif;
+  --font-head: "Young Serif", serif;
+  --color-white: hsl(0, 0%, 100%);
+  --color-stone-100: hsl(30, 54%, 90%);
+  --color-stone-150: hsl(30, 18%, 87%);
+  --color-stone-600: hsl(30, 10%, 34%);
+  --color-stone-900: hsl(24, 5%, 18%);
+  --color-brown: hsl(14, 45%, 36%);
+  --color-rose-800: hsl(332, 51%, 32%);
+  --color-rose-50: hsl(330, 100%, 98%);
+}
+:where(h1, h2, h4) {
+  color: var(--color-brown);
+  font-family: var(--font-head);
+  text-transform: capitalize;
+  font-weight: 400;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+h1 {
+  color: var(--color-stone-900);
+}
+h4 {
+  font-family: var(--font-default);
+  color: var(--color-rose-800);
+  font-weight: 600;
+  font-size: medium;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+body {
+  font-family: var(--font-default);
+  background-color: var(--color-stone-100);
+  color: var(--color-stone-600);
+}
+
+section {
+  max-width: 920px;
+  width: 100%;
+  margin: 40px auto;
+  background-color: var(--color-white);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.container {
+  padding-inline: 30px;
+  margin: 0 auto;
+}
+ul,
+ol {
+  margin-left: 20px;
+}
+ul li {
+  margin-block: 10px;
+}
+ul li::marker {
+  font-size: 12px;
+}
+span {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.ing,
+.inst {
+  border-bottom: 1px solid var(--color-stone-150);
+}
+.img {
+  width: 100%;
+  overflow: hidden;
+}
+.img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.wrapper {
+  padding-block: 30px;
+}
+.prep {
+  padding: 20px;
+  background-color: var(--color-rose-50);
+}
+table {
+  width: 100%;
+  padding-block: 20px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+table tr td {
+  padding: 10px;
+}
+table tr:not(:last-child) td {
+  border-bottom: 1px solid var(--color-stone-150);
+}
+table tr td:nth-of-type(even) {
+  color: var(--color-brown);
+}
+
+@media (max-width: 768px) {
+  section {
+    margin: 0;
+    border-radius: 0;
+  }
+}
